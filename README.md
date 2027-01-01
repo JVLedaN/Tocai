@@ -19,6 +19,9 @@ Tudo está na [versão mais recente](../../releases/latest).
 - **Músicas novas:** quando entra uma música numa playlist salva, ele baixa sozinho. Dá para desligar.
 - **Suas Músicas Curtidas do Spotify:** a aba **Baixar** mostra, em poucos passos, como trazê-las.
 - **Player:** fila, favoritas, playlists suas, álbuns na ordem do disco, climas e gêneros, e a letra acompanhando a música.
+- **Selecionar várias:** marque algumas músicas, ou todas, para tocar, pôr na fila, juntar numa playlist ou favoritar de uma vez.
+- **Ordenar:** por adicionadas há pouco, título, artista ou álbum, na Biblioteca e em cada playlist. Cada uma lembra a sua ordem.
+- **Descobrir:** em **Biblioteca > Descobrir**, listas de músicas que você ainda não tem, a partir do que mais ouve, das Favoritas ou de uma playlist. Dá para ouvir antes de baixar. Cada lista muda toda semana.
 - **Parecidas com esta:** o menu da música mostra as que você já tem e outras para baixar. Em **Ajustes**, dá para continuar com parecidas quando a fila acaba.
 - **Playlists nos dois lados:** a playlist feita no celular aparece no computador ligado a ele, e as mudanças de um lado chegam ao outro.
 - **Som:** uma música emenda na outra sem silêncio no meio, todas tocam no mesmo volume e há um equalizador, em **Ajustes > Som**.
@@ -52,7 +55,7 @@ Se o Tocaí estiver aberto, o instalador pergunta e fecha por você. Da 2.7 em d
 
 Da 2.12 em diante, quando sai uma versão nova, toque em **Atualizar** no próprio aplicativo: ele baixa, confere e instala. Na primeira vez, o Android pede para permitir que o Tocaí instale aplicativos.
 
-Se você tem a 2.11 ou uma anterior, o aplicativo baixa mas não consegue instalar. Só desta vez, abra o `Tocai-2.12.apk` que ficou na pasta **Downloads** do celular.
+Se você tem a 2.11 ou uma anterior, o aplicativo baixa mas não consegue instalar. Só desta vez, abra o `Tocai-2.13.apk` que ficou na pasta **Downloads** do celular.
 
 **iPhone e iPad**
 Baixe o `Tocai-iOS.ipa` na versão mais recente e siga [o passo a passo](IPHONE-E-IPAD.md) para instalar via SideStore, AltStore, Sideloadly ou TestFlight.
@@ -81,6 +84,7 @@ O instalador do Windows não tem assinatura digital, então o SmartScreen pode p
 
 | Versão | Data | O que mudou | Arquivo |
 |---|---|---|---|
+| 2.13 | 01/01/2027, 14:09 | Selecionar várias músicas de uma vez, ordenar por adicionadas há pouco, título, artista ou álbum, e Descobrir: músicas novas a partir do que você ouve, com prévia antes de baixar | [v2.13](../../releases/tag/v2.13) |
 | 2.12 | 01/01/2027, 12:24 | Atualização do celular que baixa e instala de verdade, álbuns na ordem do disco, playlists do celular também no computador, cópia automática toda semana, guia das Músicas Curtidas e músicas parecidas | [v2.12](../../releases/tag/v2.12) |
 | 2.11 | 31/12/2026, 19:40 | Capas em todas as listas, abas de artistas e álbuns, gêneros com mais fontes, músicas emendadas e no mesmo volume, equalizador, trazer músicas que já estão no celular, Android Auto e acabamento novo nas telas | fora do ar |
 | 2.10 | 30/12/2026, 15:50 | APK Android ~33% menor (ARM64 dedicado), endurecimento de segurança (`tocai://`, rede local Android, capas e cookies), economia de bateria/CPU em segundo plano com faxina automática de caches, e maior confiabilidade nas atualizações e exportações | fora do ar |
